@@ -17699,10 +17699,10 @@
 		"desc": "Aa 的 Warframe 助手，支持 QQ 官方与 OneBot V11",
 		"author": "nekox41",
 		"homepage": "https://github.com/nekox41/nonebot-plugin-aawarframe",
-		"pypi_version": "0.24.8",
+		"pypi_version": "0.24.9",
 		"pypi_create": false,
 		"pypi_run": false,
-		"git_hash": "e4f60416aafcf1b13d9e800a7f0048e5170840a4",
+		"git_hash": "094bd87b04f82468fbd4692b331218bc5c622629",
 		"git_create": false,
 		"git_run": false,
 		"last_seen": "8c49f46d83539ac3d63d8ddcab891a1b30fc6391"
