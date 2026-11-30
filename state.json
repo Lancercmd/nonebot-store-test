@@ -227,7 +227,7 @@
 		"pypi_version": "0.9.14",
 		"pypi_create": true,
 		"pypi_run": true,
-		"git_hash": "c891b9282129066a7e05ad0d8a25fd1eb7bb1df2",
+		"git_hash": "7b77fac571ec1ef799883796a17d207f8eb76d77",
 		"git_create": true,
 		"git_run": true,
 		"last_seen": "54eb1983d57ac67f8e5f92991983bf8f97265d41"
@@ -17566,7 +17566,7 @@
 		"pypi_version": "0.2.7",
 		"pypi_create": false,
 		"pypi_run": false,
-		"git_hash": "3026dd98b9cdfe4510b80216e19829b17178e8be",
+		"git_hash": "a0d0da290317e7a3428d87b8d0a7b1ff03e7240e",
 		"git_create": false,
 		"git_run": false,
 		"last_seen": "54eb1983d57ac67f8e5f92991983bf8f97265d41"
@@ -18298,6 +18298,23 @@
 		"pypi_create": false,
 		"pypi_run": false,
 		"git_hash": "afa29a8305e18d2d0366cc6437f78fd5c40a1417",
+		"git_create": false,
+		"git_run": false,
+		"last_seen": "54eb1983d57ac67f8e5f92991983bf8f97265d41"
+	},
+	"nonebot-plugin-pixiv-dl": {
+		"__nonebot2.version__": "2.5.0",
+		"first_seen": "54eb1983d57ac67f8e5f92991983bf8f97265d41",
+		"module_name": "nonebot_plugin_pixiv_dl",
+		"project_link": "nonebot-plugin-pixiv-dl",
+		"display_name": "nonebot-plugin-pixiv-dl",
+		"desc": "通过 Pixiv Web AJAX 搜索和下载作品",
+		"author": "DuoDuoJuZi",
+		"homepage": "https://github.com/DuoDuoJuZi/nonebot-plugin-pixiv-dl",
+		"pypi_version": "0.2.3",
+		"pypi_create": false,
+		"pypi_run": false,
+		"git_hash": "631ab94f882345df0b76474e0bdba0449e8df2f3",
 		"git_create": false,
 		"git_run": false,
 		"last_seen": "54eb1983d57ac67f8e5f92991983bf8f97265d41"

@@ -1,5 +1,3 @@
-已达到限制，结束测试。
-
 `nonebot2 == 2.5.0`
 ## ✅ 满足基础可靠性
 - `haruka_bot` haruka_bot
@@ -1928,4 +1926,6 @@
 - `nonebot_plugin_yrr_fortune` YRR_运势
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_cave` 回声洞
+  - `PyPI ❌` `Git ❌`
+- `nonebot_plugin_pixiv_dl` nonebot-plugin-pixiv-dl
   - `PyPI ❌` `Git ❌`
