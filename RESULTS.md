@@ -1929,3 +1929,5 @@
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_pixiv_dl` nonebot-plugin-pixiv-dl
   - `PyPI ❌` `Git ❌`
+- `nonebot_plugin_weather_fighter` 天气战士
+  - `PyPI ❌` `Git ❌`
