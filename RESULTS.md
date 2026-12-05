@@ -1931,3 +1931,5 @@
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_weather_fighter` 天气战士
   - `PyPI ❌` `Git ❌`
+- `nonebot_plugin_acemusic` Ace 媒体创作助手
+  - `PyPI ❌` `Git ❌`
