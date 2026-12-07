@@ -1895,7 +1895,7 @@
 		"pypi_version": "1.17.0",
 		"pypi_create": true,
 		"pypi_run": true,
-		"git_hash": "f3bacf39fd57c4607f0b9da5e12eeeb511b36963",
+		"git_hash": "19d1b83d932a125ed9f44c090f730d135fa8a04c",
 		"git_create": true,
 		"git_run": true,
 		"last_seen": "0f1700616aad786f4cdfed3d770a3bf74b8e85cf"
@@ -8403,10 +8403,10 @@
 		"desc": "随机生成超能力",
 		"author": "tianyisama",
 		"homepage": "https://github.com/tianyisama/nonebot_plugin_mypower",
-		"pypi_version": "0.1.6",
+		"pypi_version": "0.2.0",
 		"pypi_create": true,
 		"pypi_run": true,
-		"git_hash": "a43eae5fba5a1d7d3f58e4592c9b72908dfc6516",
+		"git_hash": "9185422515dd91ab7667cf1bd661a05a1bfa9ccb",
 		"git_create": true,
 		"git_run": true,
 		"last_seen": "0f1700616aad786f4cdfed3d770a3bf74b8e85cf"
@@ -13762,7 +13762,7 @@
 		"pypi_version": "1.1.5",
 		"pypi_create": true,
 		"pypi_run": true,
-		"git_hash": "5afaaa3da588808943bdd83551bb57a3c5daf40c",
+		"git_hash": "66a29bc36db57cceeeb340ee1bb67c61eb96c177",
 		"git_create": true,
 		"git_run": true,
 		"last_seen": "0f1700616aad786f4cdfed3d770a3bf74b8e85cf"
@@ -17872,7 +17872,7 @@
 		"pypi_version": "0.2.3",
 		"pypi_create": false,
 		"pypi_run": false,
-		"git_hash": "360c8f52dd04fe443f2f2ebde478fd4273c7424a",
+		"git_hash": "ba60b08bed3a781a9a125a9c3afebdaa99fde98d",
 		"git_create": false,
 		"git_run": false,
 		"last_seen": "0f1700616aad786f4cdfed3d770a3bf74b8e85cf"
