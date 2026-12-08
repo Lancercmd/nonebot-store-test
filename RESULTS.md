@@ -584,7 +584,7 @@
   - `PyPI ✅` `Git ✅`
 - `nonebot_plugin_wx4` 文心一言4适配
   - `PyPI ✅` `Git ✅`
-- `nonebot_plugin_mypower` nonebot-plugin-mypower
+- `nonebot_plugin_mypower` 随机超能力
   - `PyPI ✅` `Git ✅`
 - `nonebot_plugin_finallines` 最终台词
   - `PyPI ✅` `Git ✅`
