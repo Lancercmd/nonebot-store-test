@@ -1933,3 +1933,5 @@
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_acemusic` Ace 媒体创作助手
   - `PyPI ❌` `Git ❌`
+- `nonebot_plugin_spg` 卫戍协议找队友
+  - `PyPI ❌` `Git ❌`
