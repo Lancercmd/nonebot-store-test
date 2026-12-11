@@ -17869,10 +17869,10 @@
 		"desc": "Official LuckPerms REST integration for NoneBot2 + OneBot",
 		"author": "XChen446",
 		"homepage": "https://github.com/XChen446/nonebot-plugin-onebot-luckperms",
-		"pypi_version": "0.2.4",
+		"pypi_version": "0.2.6",
 		"pypi_create": false,
 		"pypi_run": false,
-		"git_hash": "af5cb6ce3184ea73e25173fab9395bb0a7e0b128",
+		"git_hash": "e86084d3af218b68d2c2fea04c96266343b0bbb6",
 		"git_create": false,
 		"git_run": false,
 		"last_seen": "0f12ec1d167ae374a8f65959ffed0242eff2bfec"
