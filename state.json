@@ -1895,7 +1895,7 @@
 		"pypi_version": "1.17.1",
 		"pypi_create": true,
 		"pypi_run": true,
-		"git_hash": "2a0eb3f9222f3863cee2d205a42502f978cd697a",
+		"git_hash": "77494a162fd999f8cab754f09d8915fedab87823",
 		"git_create": true,
 		"git_run": true,
 		"last_seen": "ccf22ec8d006d6c87949c9d670b7f076c9e55cb1"
@@ -18175,10 +18175,10 @@
 		"desc": "用指令电群友的群聊玩具：电压、电量、度数记账，带连击、暴击与供电局文案。",
 		"author": "Funny1Potato",
 		"homepage": "https://github.com/Funny1Potato/Volt-Toy",
-		"pypi_version": "0.3.0",
+		"pypi_version": "0.3.1",
 		"pypi_create": false,
 		"pypi_run": false,
-		"git_hash": "d5e1c1665cd8f86ff0186f45e48689d427e5eaf2",
+		"git_hash": "abe4768bf9140e3ec1dc46fe4339ace8904012a1",
 		"git_create": false,
 		"git_run": false,
 		"last_seen": "ccf22ec8d006d6c87949c9d670b7f076c9e55cb1"
