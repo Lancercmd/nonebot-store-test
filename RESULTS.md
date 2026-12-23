@@ -1935,3 +1935,5 @@
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_spg` 卫戍协议找队友
   - `PyPI ❌` `Git ❌`
+- `nonebot_plugin_lavi` LaVI
+  - `PyPI ❌` `Git ❌`
