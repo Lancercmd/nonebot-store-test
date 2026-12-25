@@ -1,4 +1,4 @@
-`nonebot2 == 2.5.0`
+`nonebot2 == 2.6.0`
 ## ✅ 满足基础可靠性
 - `haruka_bot` haruka_bot
   - `PyPI ✅` `Git ✅`
@@ -1079,8 +1079,6 @@
 - `nonebot_plugin_guess_song` maimai猜歌小游戏
   - `PyPI ✅` `Git ✅`
 - `nonebot_plugin_paminet_nodirtymsg` No Dirty Message
-  - `PyPI ✅` `Git ✅`
-- `nonebot_plugin_suggarex_cf` SuggarChat CloudFlare扩展
   - `PyPI ✅` `Git ✅`
 - `nonebot_plugin_dingzhen` 丁真语音生成器
   - `PyPI ✅` `Git ✅`
