@@ -1935,3 +1935,5 @@
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_lavi` LaVI
   - `PyPI ❌` `Git ❌`
+- `nonebot_plugin_nonebot` NoneBot2 状态
+  - `PyPI ❌` `Git ❌`
