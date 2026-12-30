@@ -1512,7 +1512,7 @@
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_60s` 60s日历
   - `PyPI ❌` `Git ❌`
-- `nonebot_plugin_AutoRepeater` AutoRepeater
+- `nonebot_plugin_AutoRepeater` AutoRepeater（群聊复读机）
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_arkrecord` 明日方舟抽卡记录分析
   - `PyPI ❌` `Git ❌`
@@ -1520,7 +1520,7 @@
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_tuan_chatgpt` 和团子聊天！
   - `PyPI ❌` `Git ❌`
-- `nonebot_plugin_customemote` 群聊自定义表情包
+- `nonebot_plugin_customemote` 群聊自定义表情包发送器
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_simulator_xiuxian` 修仙模拟器
   - `PyPI ❌` `Git ❌`
@@ -1936,4 +1936,6 @@
 - `nonebot_plugin_lavi` LaVI
   - `PyPI ❌` `Git ❌`
 - `nonebot_plugin_nonebot` NoneBot2 状态
+  - `PyPI ❌` `Git ❌`
+- `nonebot_plugin_gemini_toolkit` Gemini 工具箱
   - `PyPI ❌` `Git ❌`
